@@ -1,0 +1,19 @@
+body {
+    font-family: "Avenir Next";
+}
+
+.header {
+    background-color: aqua;
+    height: 120px;
+}
+.main {
+    background-color: aquamarine;
+    height: 600px;
+}
+.footer {
+    background-color: blueviolet;
+    height: 260px;
+}
+li {
+    list-style: none;
+}
